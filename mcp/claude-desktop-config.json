@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "apify-b2b-tools": {
+      "url": "https://mcp.apify.com/?actors=micalj/app-store-pain-points,micalj/ats-b2b-signals,micalj/website-contact-enricher,micalj/audio-podcast-ai-transcriber,micalj/saas-pricing-vision",
+      "headers": {
+        "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
+      }
+    }
+  }
+}

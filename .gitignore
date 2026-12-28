@@ -1,0 +1,22 @@
+# Secrets & environment
+.env
+.env.*
+
+# Generated outputs
+*.csv
+out/
+output/
+*.output.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node.js
+node_modules/
+
+# OS & logs
+.DS_Store
+*.log
