@@ -1,5 +1,7 @@
 # Apify B2B & AI Agent MCP Starter Kit
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mical479-apify-b2b-mcp-starter-37220e55/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mical479-apify-b2b-mcp-starter-37220e55)
+
 Ready-to-run **Model Context Protocol (MCP)** configs, Python scripts, and Node.js examples for five lightweight, pay-per-event Apify Actors built for AI agents (Claude Desktop, Cursor, Windsurf), GTM/RevOps workflows, and product research.
 
 Every Actor in this collection enforces **zero-charge guards on blocked or empty responses**, outputs **strict JSON schemas**, requires **zero login cookies**, and works out of the box over REST, SDKs, or Apify's hosted MCP server (`https://mcp.apify.com`).
