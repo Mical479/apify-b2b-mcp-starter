@@ -26,7 +26,7 @@ Copy [`mcp/claude-desktop-config.json`](./mcp/claude-desktop-config.json) into y
 {
   "mcpServers": {
     "apify-b2b-tools": {
-      "url": "https://mcp.apify.com/?actors=micalj/app-store-pain-points,micalj/ats-b2b-signals,micalj/website-contact-enricher,micalj/audio-podcast-ai-transcriber,micalj/saas-pricing-vision",
+      "url": "https://mcp.apify.com/?tools=micalj/ats-b2b-signals,micalj/app-store-pain-points,micalj/website-contact-enricher,micalj/audio-podcast-ai-transcriber,micalj/saas-pricing-vision",
       "headers": {
         "Authorization": "Bearer YOUR_APIFY_API_TOKEN"
       }
@@ -39,6 +39,13 @@ Once connected, you can prompt Claude or Cursor directly:
 - *"Scan iOS and Android apps for 'habit tracker', grab 50 critical 1–3 star reviews from the top opportunity app, and summarize missing features."*
 - *"Search the curated AI infrastructure directory on Workday, Greenhouse, Lever, and Ashby for remote roles mentioning Kubernetes and extract their tech stack."*
 - *"Enrich `linear.app` and `vercel.com` with MX-verified emails, social links, and detected tech stack."*
+
+### Sub-Second HTTP Standby Endpoints (Multi-Tenant Server Actors)
+
+For ultra-low-latency synchronous API calls without cold starts, two Actors also expose live Apify Actor Standby HTTP endpoints (authenticate with `Authorization: Bearer YOUR_APIFY_API_TOKEN`):
+
+- **Website Contact & Tech Stack Enricher**: `https://micalj--website-contact-enricher.apify.actor`
+- **Workday & ATS B2B Job Signals**: `https://micalj--ats-b2b-signals.apify.actor`
 
 ---
 
